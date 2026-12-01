@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Books Studio</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f5ef;
+  color: #29251f;
+}
+
+header {
+  background: #29251f;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  letter-spacing: 2px;
+}
+
+nav {
+  text-align: center;
+  padding: 18px;
+  background: white;
+}
+
+nav a {
+  color: #29251f;
+  text-decoration: none;
+  margin: 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h2 {
+  font-size: 34px;
+}
+
+.hero p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cover {
+  height: 220px;
+  background: #d9c7ae;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: #29251f;
+}
+
+.price {
+  font-weight: bold;
+  color: #98734a;
+}
+
+button {
+  background: #29251f;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer {
+  background: #29251f;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Digital Books Studio</h1>
+  <p>Discover Stories Beyond Imagination</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#books">Our Books</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to Our Digital Library</h2>
+  <p>
+    Explore beautiful novels, inspiring stories
+    and digital books from around the world.
+  </p>
+  <button onclick="document.getElementById('books').scrollIntoView()">
+    Explore Books
+  </button>
+</section>
+
+<section class="products" id="books">
+
+  <div class="card">
+    <div class="cover">BOOK 01</div>
+    <h3>The Last Memory Merchant</h3>
+    <p>A mysterious journey through forgotten memories.</p>
+    <p class="price">Coming Soon</p>
+    <button onclick="alert('Coming Soon!')">Discover</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">BOOK 02</div>
+    <h3>Inspirational Stories</h3>
+    <p>Stories filled with hope and imagination.</p>
+    <p class="price">Coming Soon</p>
+    <button onclick="alert('Coming Soon!')">Discover</button>
+  </div>
+
+</section>
+
+<section id="contact" class="hero">
+  <h2>Contact Us</h2>
+  <p>Thank you for visiting our digital bookstore.</p>
+</section>
+
+<footer>
+  <p>© 2026 Digital Books Studio</p>
+  <p>All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
